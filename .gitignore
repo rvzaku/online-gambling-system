@@ -1,0 +1,28 @@
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.eslintcache
+coverage/
+
+# Editor/OS
+.DS_Store
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+
+# TypeScript
+*.tsbuildinfo
+
+# Python / metrics
+.venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+.env.*
+
