@@ -217,8 +217,8 @@ export default function App() {
         <div className="foot-right">
           <span>Made by Atharv Motghare (23/SE/41) & Arman Khan (23/SE/33)</span>
           {playerName && <span className="player"> • Player: {playerName}</span>}
-        </div>
+      </div>
       </footer>
-    </div>
+      </div>
   );
 }

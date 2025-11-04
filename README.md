@@ -148,6 +148,27 @@ onlineGamblingSystem/
 └── README.md               # This file
 ```
 
+## Documentation
+
+- **[TECHNICAL_DOCUMENTATION.md](./TECHNICAL_DOCUMENTATION.md)**: Complete code explanation for professors/exams
+  - Architecture overview
+  - Component-by-component breakdown
+  - State management patterns
+  - React hooks & patterns
+  - Game logic algorithms
+  - Common professor questions & answers
+
+- **[METRICS.md](./METRICS.md)**: Software quality metrics documentation
+  - How to run metrics
+  - Metrics explanation
+  - Understanding results
+
+- **[SQA_ACTIVITIES.md](./SQA_ACTIVITIES.md)**: Software Quality Assurance activities
+  - SQA activities table
+  - Testing activities
+  - Quality metrics
+  - Quality assurance checklist
+
 ## Notes
 
 - Purely for entertainment; no real money involved
