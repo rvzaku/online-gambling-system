@@ -14,3 +14,4 @@ def compute_live_vars(code: str):
     avg_live = len(vars_used) / max(1, len(unique_vars))
     return live_vars, avg_live
 
+
